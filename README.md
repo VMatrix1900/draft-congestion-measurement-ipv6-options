@@ -2,10 +2,10 @@
 
 This is the working area for the individual Internet-Draft, "IPv6 Options for Congestion Measurement".
 
-* [Editor's Copy](https://VMatrix1900.github.io/draft-congestion-measurement-ipv6-options/#go.draft-shi-ippm-congestion-measurement-ipv6-options.html)
-* [Datatracker Page](https://datatracker.ietf.org/doc/draft-shi-ippm-congestion-measurement-ipv6-options)
-* [Individual Draft](https://datatracker.ietf.org/doc/html/draft-shi-ippm-congestion-measurement-ipv6-options)
-* [Compare Editor's Copy to Individual Draft](https://VMatrix1900.github.io/draft-congestion-measurement-ipv6-options/#go.draft-shi-ippm-congestion-measurement-ipv6-options.diff)
+* [Editor's Copy](https://VMatrix1900.github.io/draft-congestion-measurement-ipv6-options/#go.draft-shi-bpm-congestion-measurement-ipv6-options.html)
+* [Datatracker Page](https://datatracker.ietf.org/doc/draft-shi-bpm-congestion-measurement-ipv6-options)
+* [Individual Draft](https://datatracker.ietf.org/doc/html/draft-shi-bpm-congestion-measurement-ipv6-options)
+* [Compare Editor's Copy to Individual Draft](https://VMatrix1900.github.io/draft-congestion-measurement-ipv6-options/#go.draft-shi-bpm-congestion-measurement-ipv6-options.diff)
 
 
 ## Contributing
