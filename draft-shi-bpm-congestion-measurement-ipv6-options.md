@@ -7,18 +7,25 @@ lang: en
 
 title: IPv6 Options for Congestion Measurement
 abbrev: CM
-docname: draft-shi-ippm-congestion-measurement-ipv6-options-latest
+docname: draft-shi-bpm-congestion-measurement-ipv6-options-latest
 obsoletes:
 updates:
 
 area: "Operations and Management"
-workgroup: "IP Performance Measurement"
+workgroup: "Benchmarking & Performance Measurements"
 
 kw:
   - Congestion Measurement
   - IPv6
 
 author:
+ -
+  ins: P. Volpato
+  name: Paolo Volpato
+  organization: Huawei
+  email: paolo.volpato@huawei.com
+  city: Vimodrone (Milan)
+  country: Italy
  -
   ins: G. Fioccola
   name: Giuseppe Fioccola
@@ -72,7 +79,7 @@ This document defines how Congestion Measurement Data Fields are encapsulated in
 
 # Introduction {#intro}
 
-{{?I-D.shi-ippm-congestion-measurement-data}} introduces data fields of Congestion Measurement which enables sender to obtain the degree of congestion across the path.
+{{?I-D.shi-bpm-congestion-measurement-data}} introduces data fields of Congestion Measurement which enables sender to obtain the degree of congestion across the path.
 This document defines the IPv6 encapsulation of the Congestion Measurement Data Fields.
 
 ## Requirements Language
@@ -103,7 +110,7 @@ where:
 - Opt Type: Type value is TBD1, an 8-bit unsigned integer. Identifier of the type of this Congestion Measurement Option.
 - Opt Data Len: An 8-bit unsigned integer. The length of the Option Data field of this option, that is, the length of the Congestion Measurement Data-Fields.
 - Congestion Measurement Data-Fields: Option-Type-specific data. It carries the data fields for Congestion Measurement
-as specified in {{?I-D.shi-ippm-congestion-measurement-data}}.
+as specified in {{?I-D.shi-bpm-congestion-measurement-data}}.
 
 ## Congestion Measurement Hop-by-hop Options Header (HBH)
 
@@ -112,7 +119,7 @@ In this case, each node along the path can inspect the Congestion Info Data fiel
 If the U bit of Congestion Measurement Data-Fields is set, intermediate nodes will modify the Congestion Info Data field accordingly.
 In theory, the presence of the Hop-by-Hop Option should not affect the traffic throughput both on nodes that do not recognize this Option and on the nodes that support it.
 However, in a real implementation, a packet with a Hop-by-hop Option may be skipped or processed in the slow path.
-Proposals to mitigate the problem are out of the scope for this document.
+A node can read it or not, but this does not affect the packet behavior. The congestion measurement can be done for those nodes configured to read this Option.
 
 ## Congestion Measurement Destination Options Header (DOH)
 
@@ -126,7 +133,7 @@ TBD
 
 # Security Considerations
 
-The security considerations of the Congestion Measurement are discussed in {{?I-D.shi-ippm-congestion-measurement-data}}.
+The security considerations of the Congestion Measurement are discussed in {{?I-D.shi-bpm-congestion-measurement-data}}.
 
 # IANA Considerations
 
