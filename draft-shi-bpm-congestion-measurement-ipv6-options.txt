@@ -2,17 +2,18 @@
 
 
 
-IP Performance Measurement                                   G. Fioccola
-Internet-Draft                                                   T. Zhou
-Intended status: Standards Track                                  Huawei
-Expires: 20 June 2027                                             Y. Liu
+Benchmarking & Performance Measurements                       P. Volpato
+Internet-Draft                                               G. Fioccola
+Intended status: Standards Track                                 T. Zhou
+Expires: 20 June 2027                                             Huawei
+                                                                  Y. Liu
                                                                   M. Han
                                                             China Unicom
                                                         17 December 2026
 
 
                 IPv6 Options for Congestion Measurement
-       draft-shi-ippm-congestion-measurement-ipv6-options-latest
+        draft-shi-bpm-congestion-measurement-ipv6-options-latest
 
 Abstract
 
@@ -83,7 +84,7 @@ Table of Contents
 
 1.  Introduction
 
-   [I-D.shi-ippm-congestion-measurement-data] introduces data fields of
+   [I-D.shi-bpm-congestion-measurement-data] introduces data fields of
    Congestion Measurement which enables sender to obtain the degree of
    congestion across the path.  This document defines the IPv6
    encapsulation of the Congestion Measurement Data Fields.
@@ -126,7 +127,7 @@ Table of Contents
 
    *  Congestion Measurement Data-Fields: Option-Type-specific data.  It
       carries the data fields for Congestion Measurement as specified in
-      [I-D.shi-ippm-congestion-measurement-data].
+      [I-D.shi-bpm-congestion-measurement-data].
 
 2.1.  Congestion Measurement Hop-by-hop Options Header (HBH)
 
@@ -139,8 +140,10 @@ Table of Contents
    Option should not affect the traffic throughput both on nodes that do
    not recognize this Option and on the nodes that support it.  However,
    in a real implementation, a packet with a Hop-by-hop Option may be
-   skipped or processed in the slow path.  Proposals to mitigate the
-   problem are out of the scope for this document.
+   skipped or processed in the slow path.  A node can read it or not,
+   but this does not affect the packet behavior.  The congestion
+   measurement can be done for those nodes configured to read this
+   Option.
 
 2.2.  Congestion Measurement Destination Options Header (DOH)
 
@@ -159,7 +162,7 @@ Table of Contents
 4.  Security Considerations
 
    The security considerations of the Congestion Measurement are
-   discussed in [I-D.shi-ippm-congestion-measurement-data].
+   discussed in [I-D.shi-bpm-congestion-measurement-data].
 
 5.  IANA Considerations
 
@@ -191,12 +194,13 @@ Table of Contents
 
 6.2.  Informative References
 
-   [I-D.shi-ippm-congestion-measurement-data]
-              Fioccola, G., Zhou, T., Zhao, G., and Z. Li, "Data Fields
-              for Congestion Measurement", Work in Progress, Internet-
-              Draft, draft-shi-ippm-congestion-measurement-data-06, 22
-              June 2026, <https://datatracker.ietf.org/doc/html/draft-
-              shi-ippm-congestion-measurement-data-06>.
+   [I-D.shi-bpm-congestion-measurement-data]
+              Volpato, P., Fioccola, G., Zhou, T., Zhao, G., and Z. Li,
+              "Data Fields for Congestion Measurement", Work in
+              Progress, Internet-Draft, draft-shi-bpm-congestion-
+              measurement-data-00, 17 December 2026,
+              <https://datatracker.ietf.org/doc/html/draft-shi-bpm-
+              congestion-measurement-data-00>.
 
 Contributors
 
@@ -208,6 +212,13 @@ Contributors
 
 
 Authors' Addresses
+
+   Paolo Volpato
+   Huawei
+   Vimodrone (Milan)
+   Italy
+   Email: paolo.volpato@huawei.com
+
 
    Giuseppe Fioccola
    Huawei
