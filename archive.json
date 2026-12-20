@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-17T03:40:13.513355+00:00",
+  "timestamp": "2026-12-20T02:33:33.502815+00:00",
   "repo": "VMatrix1900/draft-congestion-measurement-ipv6-options",
   "labels": [
     {
@@ -407,7 +407,7 @@
       "id": "PR_kwDOLfFDGc7R2z1q",
       "title": "upstream merge template repository",
       "url": "https://github.com/VMatrix1900/draft-congestion-measurement-ipv6-options/pull/11",
-      "state": "OPEN",
+      "state": "MERGED",
       "author": "VMatrix1900",
       "authorAssociation": "OWNER",
       "assignees": [],
@@ -416,17 +416,19 @@
       ],
       "body": "Merge https://github.com/martinthomson/internet-draft-template 92e42e9",
       "createdAt": "2026-04-13T03:25:06Z",
-      "updatedAt": "2026-04-13T03:25:07Z",
+      "updatedAt": "2026-12-17T07:27:16Z",
       "baseRepository": "VMatrix1900/draft-congestion-measurement-ipv6-options",
       "baseRefName": "main",
       "baseRefOid": "56b99020b0d9b89655d200d89c1c56b6edf2dfb3",
       "headRepository": "VMatrix1900/draft-congestion-measurement-ipv6-options",
       "headRefName": "chore/template_sync_92e42e9",
       "headRefOid": "f3269aa1d30d11bf5941859d93af53406f379745",
-      "closedAt": null,
-      "mergedAt": null,
-      "mergedBy": null,
-      "mergeCommit": null,
+      "closedAt": "2026-12-17T07:27:16Z",
+      "mergedAt": "2026-12-17T07:27:16Z",
+      "mergedBy": "giuseppefioccola",
+      "mergeCommit": {
+        "oid": "9c339d27255c01d8af30ad48a74b72f7784edcca"
+      },
       "comments": [],
       "reviews": []
     }
